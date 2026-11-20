@@ -1898,3 +1898,15 @@ dialog :link {
   }
 }
 /*#endif*/
+
+/* Hide download and print buttons */
+#downloadButton,
+#secondaryDownload,
+#download,
+#secondaryDownloadButton,
+#printButton,
+#secondaryPrint,
+#print,
+#secondaryPrintButton {
+    display: none !important;
+}
